@@ -62,8 +62,6 @@ SAKURA_AI_MODEL=gpt-oss-120b
 SAKURA_AI_BASE_URL=https://api.ai.sakura.ad.jp/v1
 
 # MCP Server設定（オプション）
-MCP_USERNAME=your-username-here
-MCP_PASSWORD=your-password-here
 MCP_ENABLED=false
 ```
 
