@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "cdata": {
+      "url": "https://mcp.cloud.cdata.com/mcp",
+      "transport": "streamable_http",
+      "headers" : {"Authorization":"Basic UserName:APIToken"}
+    }
+  }
+}
