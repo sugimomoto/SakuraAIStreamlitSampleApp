@@ -2,6 +2,8 @@
 
 さくらのAI APIを使用した対話型チャットアプリケーションです。Streamlit、LangChain、LangGraphを使用して構築されています。
 
+![sakura-streamlit.gif](/sakura-streamlit.gif)
+
 ## 機能
 
 - さくらのAI (gpt-oss-120b) との対話型チャット
